@@ -1,0 +1,24 @@
+class Doughnut {
+  cook() {
+    return "Fry until golden brown.";
+  }
+}
+
+class BostonCream < Doughnut {}
+
+AssertEquals("Fry until golden brown.", BostonCream().cook());
+
+class Doughnut {
+  cook() {
+    print "Fry until golden brown.";
+  }
+}
+
+class BostonCream < Doughnut {
+  cook() {
+    super.cook();
+    return "Pipe full of custard and coat with chocolate.";
+  }
+}
+
+AssertEquals("Pipe full of custard and coat with chocolate.", BostonCream().cook());

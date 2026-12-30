@@ -1,0 +1,27 @@
+list basiclst = [1,2,35325];
+print "Test using the list length.";
+AssertEquals(3, basiclst.length);
+
+var basicsecondlst = [1,2,3];
+print "Test using the list length.";
+AssertEquals(3, basicsecondlst.length);
+
+
+var emptylst = [];
+print "Test using the empty list length.";
+AssertEquals(0, emptylst.length);
+
+list lstwithnewelement = [1, 2];
+lstwithnewelement.push(3);
+print "Test using the list length and pushing into list one more element.";
+AssertEquals(3, lstwithnewelement.length);
+
+list lstremove = [1,2,3,4];
+lstremove.pop();
+print "Test using the list length and pop the element of list.";
+AssertEquals(3, lstremove.length);
+
+list lstremovempty = [1];
+lstremovempty.pop();
+print "Test using the list length and pop the element of list with length 1.";
+AssertEquals(0, lstremovempty.length);

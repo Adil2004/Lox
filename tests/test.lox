@@ -1,0 +1,188 @@
+class Material {
+  example() {
+    return "Stone";
+  }
+}
+
+var value = Material();
+AssertEquals("Stone", value.example());
+
+class Classuse {}
+var classexample = Classuse();
+print classexample; 
+
+class Calculator {
+  calculate() {
+    return 15 + 25;
+  }
+}
+
+AssertEquals(40, Calculator().calculate());
+
+class Thing {
+  getCallback() {
+    fun localFunction() {
+      return 1;
+    }
+
+    return localFunction;
+  }
+}
+
+var callback = Thing().getCallback();
+AssertEquals(1,callback());
+
+
+class Box {}
+
+fun notMethod(argument) {
+  return "function with " + argument;
+}
+
+var box = Box();
+box.function = notMethod;
+AssertEquals("function with argument", box.function("argument"));
+
+
+class Cake {
+  taste() {
+    var adjective = "adjective";
+    return "Function " + this.value + " has " + adjective + "!";
+  }
+}
+
+var cake = Cake();
+cake.value = "new";
+AssertEquals("Function new has adjective!", cake.taste()); 
+
+fun func() {
+  return "Hello World";
+}
+
+AssertEquals(func(), "Hello World");
+
+fun count(n) {
+  if (n > 1) count(n - 1);
+  return n;
+}
+
+AssertEquals(count(3), 3);
+
+fun add(a, b, c) {
+  return a + b + c;
+}
+
+AssertEquals(6, add(1,2,3));
+
+fun returnNil(a,b,c) {
+}
+
+AssertEquals( , returnNil(1,2,3));
+
+fun sayHi(first, last) {
+  return "Hi, " + first + " " + last + "!";
+}
+
+AssertEquals(sayHi("Dear", "Reader"), "Hi, Dear Reader!");
+
+
+fun function() {
+  return 0;
+}
+
+fun functionTwo() {
+  return function() + 1;
+}
+
+AssertEquals(functionTwo(), 1);
+
+class Doughnut {
+  cook() {
+    return "Fry until golden brown.";
+  }
+}
+
+class BostonCream < Doughnut {}
+
+AssertEquals("Fry until golden brown.", BostonCream().cook());
+
+class Doughnut {
+  cook() {
+    print "Fry until golden brown.";
+  }
+}
+
+class BostonCream < Doughnut {
+  cook() {
+    super.cook();
+    return "Pipe full of custard and coat with chocolate.";
+  }
+}
+
+AssertEquals("Pipe full of custard and coat with chocolate.", BostonCream().cook());
+
+list basiclst = [1,2,35325];
+print "Test using the list length.";
+AssertEquals(3, basiclst.length);
+
+var basicsecondlst = [1,2,3];
+print "Test using the list length.";
+AssertEquals(3, basicsecondlst.length);
+
+
+var emptylst = [];
+print "Test using the empty list length.";
+AssertEquals(0, emptylst.length);
+
+list lstwithnewelement = [1, 2];
+lstwithnewelement.push(3);
+print "Test using the list length and pushing into list one more element.";
+AssertEquals(3, lstwithnewelement.length);
+
+list lstremove = [1,2,3,4];
+lstremove.pop();
+print "Test using the list length and pop the element of list.";
+AssertEquals(3, lstremove.length);
+
+list lstremovempty = [1];
+lstremovempty.pop();
+print "Test using the list length and pop the element of list with length 1.";
+AssertEquals(0, lstremovempty.length);
+
+
+var a = "global a";
+var b = "global b";
+var c = "global c";
+{
+  var a = "outer a";
+  var b = "outer b";
+  {
+    var a = "inner a";
+    print a;
+    print b;
+    print c;
+  }
+  print a;
+  print b;
+  print c;
+}
+print a;
+print b;
+print c;
+
+
+var valueone = 40;
+var valuetwo = 30;
+AssertEquals(valueone + valuetwo, 70);
+
+fun trueFunc() {
+  return true;
+}
+
+fun falseFunc() {
+  return false;
+}
+
+
+AssertTrue(trueFunc());
+AssertFalse(falseFunc());

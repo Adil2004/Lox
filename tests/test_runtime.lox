@@ -1,0 +1,15 @@
+print clock();
+
+fun func() {
+  print "Hello World";
+}
+{
+  var i = 0;
+  while (i < 30) {
+    func();
+    i = i + 1;
+  }
+}
+
+print "function called 30 times.";
+print clock();

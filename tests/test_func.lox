@@ -1,0 +1,40 @@
+fun func() {
+  return "Hello World";
+}
+
+AssertEquals(func(), "Hello World");
+
+fun count(n) {
+  if (n > 1) count(n - 1);
+  return n;
+}
+
+AssertEquals(count(3), 3);
+
+fun add(a, b, c) {
+  return a + b + c;
+}
+
+AssertEquals(6, add(1,2,3));
+
+fun returnNil(a,b,c) {
+}
+
+AssertEquals( , returnNil(1,2,3));
+
+fun sayHi(first, last) {
+  return "Hi, " + first + " " + last + "!";
+}
+
+AssertEquals(sayHi("Dear", "Reader"), "Hi, Dear Reader!");
+
+
+fun function() {
+  return 0;
+}
+
+fun functionTwo() {
+  return function() + 1;
+}
+
+AssertEquals(functionTwo(), 1);
