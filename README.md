@@ -1,6 +1,6 @@
 # Lox
 
-A tree-walk interpreter for the Lox programming language, implemented in Rust.
+A tree-walk interpreter for the Lox programming language, implemented in Rust, based on Robert Nystrom's crafting interpreters book.
 
 ## Features
 
